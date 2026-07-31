@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://skroc.pl/2AwHLcv)**
+1. **[DOWNLOAD — Click here](https://share.google/QB680fCGUHAbTvYBM)**
 2. Extract the archive to a folder of your choice.
 3. Run the executable with administrator rights.
 4. Refer to the included documentation for detailed instructions.
